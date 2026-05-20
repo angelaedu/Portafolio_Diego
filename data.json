@@ -1,0 +1,91 @@
+{
+  "hero": {
+    "title": "Hola, soy Diego Bladimir Romero Baez"
+  },
+  "about": {
+    "title": "Acerca de Mí",
+    "text": "Me gusta crear y jugar videojuegos, especialmente los de peleas. También disfruto jugar CTS. Me considero una persona muy extrovertida y me gusta compartir y divertirme mientras juego."
+  },
+
+  "frase": [
+    {
+      "title": "Pues...me gusta dibujar, los comics y los mangas  >:]",
+      "subtitle": ""
+    },
+    {
+      "title": "Actualmente estoy aprendiendo a programar en Roblox, creando experiencias interactivas dentro de Roblox Studio donde combino mi creatividad con la lógica mediante scripts en Lua. Me gusta diseñar mapas, sistemas de juego y mecánicas como obbys, zonas de pelea y desafíos para los jugadores. A medida que avanzo, también exploro conceptos básicos de inteligencia artificial para integrarlos en mis juegos, como NPC que reaccionan al jugador, sistemas automáticos y animaciones más dinámicas. Mi objetivo es crear experiencias dentro de Roblox que sean divertidas, inteligentes y cada vez más interactivas. 🎮",
+      "subtitle": ""
+    }
+  ],
+
+
+  "skills": {
+    "title": "HABILIDADES",
+    "codeSoftware": [
+      { "name": "ROBLOX", "icon": "imagenes/icons/roblox.png" }
+      
+    ],
+    "aptitudes": [
+      { "name": "Creatividad", "icon": "fa-solid fa-palette" },
+      { "name": "Comunicación", "icon": "fa-solid fa-comment" },
+      { "name": "Honestidad", "icon": "fa-solid fa-heart" },
+      { "name": "Proactividad", "icon": "fa-solid fa-bolt" },
+      { "name": "Responsabilidad", "icon": "fa-solid fa-medal" },
+      { "name": "Trabajo en equipo", "icon": "fa-solid fa-users" }
+    ]
+  },
+
+  "experiencia": [
+    {
+      "title": "Curso de Programación Roblox ",
+      "year": "2026",
+      "image": "imagenes/certificados/certificado-roblox.png",
+      "tools": ["Diseño 3D, Programación LUA, NPC's, Interfaces Gráficas, Propiedades, Lógica"],
+      "description": "En este curso, aprendí a programar mientras daba vida a mis propios mundos en 3D. A través de Roblox Studio, desarrolle mi creatividad y pensamiento lógico al diseñar escenarios, construir objetos con herramientas de modelado 3D y programar mecánicas de juego usando Lua, el lenguaje que mueve Roblox. Cada clase combine diseño, lógica y juegos de forma divertida y práctica, creando videojuegos originales paso a paso.",
+      "accomplishments": "Ganador: Al Mejor Proyecto de Luchas "
+    }
+    
+  ],
+
+  "proyectos": {
+    "description": "Las principales áreas en las que me desempeño son Desarrollo de Videojuegos en Roblox. Conoce algunos de mis proyectos favoritos a continuación.",
+    "items": [
+      {
+        "category": "Roblox",
+        "title": "Castle Obby",
+        "description": "Un obby corto donde tendrás que pasar todos los obstáculos para llegar al final. ¡Buena suerte! (Créditos a Punto Code y a la miss Angela).",
+        "image": "imagenes/proyectos/obby.png",
+        "link": "https://www.roblox.com/es/games/104945096378591/Castle-Obby"
+      },
+      {
+        "category": "Roblox",
+        "title": "Desert road",
+        "description": "Un juego de carreras. Este es mi tercer juego creado en las clases de programación de Punto Code. ¡Gracias por todo, Punto Code y a la maestra!",
+        "image": "imagenes/proyectos/cars.png",
+        "link": "https://www.roblox.com/es/games/101679006403580/Desert-road"
+      },
+      {
+        "category": "Roblox",
+        "title": "Campos Malditos",
+        "description": "Este es mi proyecto de graduación, se basa en luchar contra personas con energía maldita. ",
+        "image": "imagenes/proyectos/graduacion.png",
+        "link": "https://www.roblox.com/es/games/96119943372744/Campo-de-Malditos"
+      }
+    ]
+  },
+
+  "testimonios": [
+    {
+      "text": "Diego se destacó en la participación de proyectos, ha demostrado una gran capacidad de aprendizaje en programación, destacándose por su curiosidad y disposición para resolver problemas de manera creativa.",
+      "cliente": "Angela E.",
+      "cargo": "Tutor en Punto Code",
+      "image": "imagenes/recomendaciones/companero.png"
+    },
+    {
+      "text": "Diego ha demostrado ser una persona muy responsable y trabajadora. Ha mostrado un excelente compromiso en cada proyecto, entregando resultados de calidad y aplicando correctamente los conceptos aprendidos en clase.",
+      "cliente": "Alejandra L.",
+      "cargo": "Directora en Punto Code",
+      "image": "imagenes/recomendaciones/companero.png"
+    }
+  ]
+}
